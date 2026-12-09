@@ -1,0 +1,6 @@
+# Anteprima: il sito non va ancora nei motori di ricerca (vedi contenuti.json, sito.anteprima_noindex).
+# Le pagine si possono leggere, ma hanno "noindex". Al lancio: anteprima_noindex false e la riga Sitemap si attiva da sola.
+User-agent: *
+Disallow:
+
+# Sitemap: https://www.timodella.it/sitemap.xml

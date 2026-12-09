@@ -1,0 +1,4 @@
+Lato (lato-*.woff2): Łukasz Dziedzic, SIL Open Font License 1.1.
+Open Sans (open-sans-*.woff2): The Open Sans Project Authors, SIL Open Font License 1.1.
+Bad Script (bad-script-400.woff2): Gaslight, SIL Open Font License 1.1.
+Copie degli stessi file usati dall'app di Ti Modella (app/public/fonts): nessuna richiesta a Google Fonts.

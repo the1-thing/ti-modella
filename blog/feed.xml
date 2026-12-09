@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Il blog di Gina · Ti Modella</title>
+  <link>https://www.timodella.it/blog/</link>
+  <atom:link href="https://www.timodella.it/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Gina Brunetti risponde alle domande di ogni giorno: dimagrire senza fame, trattamenti per il corpo, abitudini che durano. Dal centro Ti Modella di Mirto Crosia.</description>
+  <language>it-IT</language>
+  <lastBuildDate>Tue, 08 Dec 2026 06:00:00 GMT</lastBuildDate>
+  <item>
+    <title>Effetto yo-yo: perché torni al punto di partenza</title>
+    <link>https://www.timodella.it/blog/effetto-yo-yo-dieta/</link>
+    <guid isPermaLink="true">https://www.timodella.it/blog/effetto-yo-yo-dieta/</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 GMT</pubDate>
+    <category>Dimagrire senza fame</category>
+    <description>Sei dimagrita altre volte e poi sei tornata al punto di partenza? Ecco perché succede, e perché la tua forza di volontà non c&apos;entra.</description>
+  </item>
+</channel>
+</rss>
